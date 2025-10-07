@@ -1,2 +1,16 @@
-# library-management-system
-A simple Library Management System built with HTML and CSS. It allows users to view available books, issue or return books, and contact the library. This beginner-friendly project demonstrates web page design, layout, and deployment using GitHub Pages.
+# 📚 Library Management System
+
+A simple **Library Management System** built using **HTML and CSS**.  
+This project is designed for beginners to understand how to create, style, and deploy a static website using **GitHub Pages**.
+
+---
+
+## 🧩 Project Overview
+
+This project simulates a basic library website where users can:
+- View a list of available books  
+- Fill out a form to issue or return a book  
+- Learn about the library  
+- Contact the library admin  
+
+It focuses purely on **frontend design** — no backend or database is required.
